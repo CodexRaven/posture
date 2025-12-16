@@ -1,2 +1,2 @@
 # posture
-posture buddy sih
+posture buddy
